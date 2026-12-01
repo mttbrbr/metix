@@ -9,7 +9,7 @@ permalink: /limits/
 
 ## It does not finish on two real geometries
 
-On a Formula Student **front wing** (391k wall triangles, many thin blades and parallel foils 2 to 3 mm apart) and on a **full car body** (414k wall triangles, roof bars, window trims, mirrors, bumpers), Metix does not produce a mesh. Both stop at the same point: about 1% of the triangles of the layer front are not Delaunay faces, and a single one is enough to stop the core.
+On two **industrial geometries** (391k and 414k wall triangles, with many thin blades, narrow gaps and small details), Metix does not produce a mesh. Both stop at the same point: about 1% of the triangles of the layer front are not Delaunay faces, and a single one is enough to stop the core.
 
 Where they are: on details smaller than the layer stack. The layer columns get squashed there, and the front copies the defects of the wall. The front is **folded** in those places, so nothing built on top can repair it. This is not a calculation error, it is a property of the construction. Layer-first meshing has a structural weak point at small notches and thin blades, and it is the one we are attacking.
 
@@ -17,7 +17,7 @@ Where they are: on details smaller than the layer stack. The layer columns get s
 
 | Idea | Outcome |
 |---|---|
-| Close narrow gaps in the solid before meshing (morphological closing) | dropped for the front wing: the surface moves at most 0.06 mm, there is nothing to close. Still useful for contacts and slits |
+| Close narrow gaps in the solid before meshing (morphological closing) | dropped for the first geometry: the surface moves at most 0.06 mm, there is nothing to close. Still useful for contacts and slits |
 | Fill the zone above the front with our own Voronoi cells | dropped: two prototypes agree the front is folded, so nothing above it can fix it |
 | A second, coarse and smooth front above the first | promising, it is Delaunay; the joint between the two fronts is missing |
 | Rebuild the whole volume with Voronoi cells | dropped: it loses the layers |

@@ -22,7 +22,7 @@ The name of the order matters: layers first, then the volume. snappyHexMesh does
 
 ## Where it stands, in one paragraph
 
-On simple and medium geometries (spheres, wings, a blended wing body, a wing with flap, plates and pod) Metix produces meshes that pass OpenFOAM `checkMesh`. On a sphere of about 0.9M cells it takes 22 s on 24 threads, against about 28 s for snappyHexMesh on 12 MPI ranks. On two **real, dirty** geometries, a Formula Student front wing and a full car body, **it still does not finish**. We are working on exactly that.
+On simple and medium geometries (spheres, wings, a blended wing body, a wing with flap, plates and pod) Metix produces meshes that pass OpenFOAM `checkMesh`. On a sphere of about 0.9M cells it takes 22 s on 24 threads, against about 28 s for snappyHexMesh on 12 MPI ranks. On two **real, dirty** geometries, two industrial cases, **it still does not finish**. We are working on exactly that.
 
 ## Read next
 
