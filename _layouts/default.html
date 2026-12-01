@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+    <meta name="description" content="{{ site.description | strip | normalize_whitespace }}">
+    <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
+</head>
+<body>
+    <div id="progress-container"><div id="progress-bar"></div></div>
+    <header class="site-header">
+        <nav>
+            <a href="{{ '/' | relative_url }}" class="site-title"><img class="logo" src="{{ '/assets/images/logo-dark.svg' | relative_url }}" alt="Metix"></a>
+            <div class="nav-links">
+                <a href="{{ '/features/' | relative_url }}">Features</a>
+                <a href="{{ '/results/' | relative_url }}">Results</a>
+                <a href="{{ '/limits/' | relative_url }}">Limits</a>
+                <a href="{{ '/devlog/' | relative_url }}">Dev log</a>
+                <a href="{{ '/transparency/' | relative_url }}">Transparency</a>
+            </div>
+        </nav>
+    </header>
+    <main class="page-content">
+        {{ content }}
+    </main>
+    <footer class="site-footer">
+        <p>&copy; {{ site.time | date: '%Y' }} Matteo Barbieri. Status as of 2026-12-01. <a href="mailto:metix@mttbrbr.com">metix@mttbrbr.com</a> &middot; <a href="{{ '/privacy/' | relative_url }}">Privacy</a></p>
+    </footer>
+    <script>
+        document.addEventListener('scroll', function() {
+            var d = document.documentElement;
+            var s = (d.scrollTop / (d.scrollHeight - d.clientHeight)) * 100;
+            var b = document.getElementById('progress-bar');
+            if (b) { b.style.width = s + '%'; }
+        });
+    </script>
+</body>
+</html>

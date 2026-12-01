@@ -1,0 +1,24 @@
+title: Metix
+email: metix@mttbrbr.com
+description: >-
+  Metix is a polyhedral mesher for OpenFOAM, in development. This site reports
+  what works, what does not, and how fast it is moving. No source code is published here.
+baseurl: ""
+url: "https://metix.mttbrbr.com"
+author: Matteo Barbieri
+lang: en
+timezone: Europe/Rome
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+exclude:
+  - vendor/
+  - .bundle/
+  - Gemfile
+  - Gemfile.lock
+markdown: kramdown

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" role="img" aria-label="The dual polygon of a wall vertex on one layer, and the layer cell that follows from it">
+<rect width="700" height="300" fill="#0a0a0a"/>
+<g stroke="#555" fill="none"><path d="M85 25L215 25L280 138L215 250L85 250L20 138Z"/><path d="M150 138L85 25M150 138L215 25M150 138L280 138M150 138L215 250M150 138L85 250M150 138L20 138"/></g>
+<path d="M105 70L195 70L240 138L195 206L105 206L60 138Z" transform="translate(0 0)" fill="#F76B1533" stroke="#e0e0e0" stroke-width="2"/>
+<circle cx="150" cy="138" r="5" fill="#e0e0e0"/>
+<g fill="#e0e0e0"><circle cx="105" cy="70" r="3.5"/><circle cx="195" cy="70" r="3.5"/><circle cx="240" cy="138" r="3.5"/><circle cx="195" cy="206" r="3.5"/><circle cx="105" cy="206" r="3.5"/><circle cx="60" cy="138" r="3.5"/></g>
+<text x="150" y="285" text-anchor="middle" fill="#888" font-family="ui-monospace,Menlo,monospace" font-size="13">dual polygon of one wall vertex</text>
+<g stroke="#888" fill="none"><path d="M430 90L505 70L580 90L505 110Z M430 90V200M580 90V200M505 110V220M430 200L505 220L580 200"/></g>
+<path d="M430 90L505 70L580 90L505 110Z" fill="#F76B1555" stroke="#bbb"/>
+<path d="M430 200L505 180L580 200L505 220Z" fill="#F76B1533" stroke="#888"/>
+<text x="505" y="285" text-anchor="middle" fill="#888" font-family="ui-monospace,Menlo,monospace" font-size="13">layer cell: a prism between two layers</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-label="Metix pipeline: geometry, feature curves, wall remeshing, layers, Delaunay core, Voronoi dual, quality check and OpenFOAM mesh">
+<style>.b{fill:#161616;stroke:#555;rx:6}.t{fill:#e0e0e0;font:15px ui-monospace,Menlo,Consolas,monospace}.s{fill:#888;font:12px ui-monospace,Menlo,Consolas,monospace}.a{stroke:#F76B15;stroke-width:2;fill:none;marker-end:url(#h)}.hl{stroke:#F76B15}</style>
+<defs><marker id="h" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#F76B15"/></marker></defs>
+<rect width="900" height="330" fill="#0a0a0a"/>
+<rect class="b" x="20" y="30" width="230" height="64" rx="6"/><text class="t" x="135" y="58" text-anchor="middle">1 Geometry</text><text class="s" x="135" y="78" text-anchor="middle">STL / OBJ, cleaning</text>
+<rect class="b" x="335" y="30" width="230" height="64" rx="6"/><text class="t" x="450" y="58" text-anchor="middle">2 Feature curves</text><text class="s" x="450" y="78" text-anchor="middle">sharp edges, corners</text>
+<rect class="b" x="650" y="30" width="230" height="64" rx="6"/><text class="t" x="765" y="58" text-anchor="middle">3 Wall remeshing</text><text class="s" x="765" y="78" text-anchor="middle">graded to target size</text>
+<rect class="b" x="650" y="140" width="230" height="64" rx="6"/><text class="t" x="765" y="168" text-anchor="middle">4 Boundary layers</text><text class="s" x="765" y="188" text-anchor="middle">extruded, fans at creases</text>
+<rect class="b" x="335" y="140" width="230" height="64" rx="6"/><text class="t" x="450" y="168" text-anchor="middle">5 Delaunay core</text><text class="s" x="450" y="188" text-anchor="middle">graded tets, Lloyd relaxation</text>
+<rect class="b" x="20" y="140" width="230" height="64" rx="6"/><text class="t" x="135" y="168" text-anchor="middle">6 Voronoi dual</text><text class="s" x="135" y="188" text-anchor="middle">polyhedral cells</text>
+<rect class="b" x="20" y="240" width="230" height="64" rx="6"/><text class="t" x="135" y="268" text-anchor="middle">7 Quality + write</text><text class="s" x="135" y="288" text-anchor="middle">checkMesh, polyMesh</text>
+<path class="a" d="M250 62H330"/><path class="a" d="M565 62H645"/><path class="a" d="M765 94V135"/><path class="a" d="M650 172H570"/><path class="a" d="M335 172H255"/><path class="a" d="M135 204V235"/>
+</svg>
